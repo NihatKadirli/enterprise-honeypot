@@ -5,6 +5,10 @@ Multi-protocol honeypot system for cybersecurity threat detection and analysis.
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 
+## View
+
+<img width="1547" height="745" alt="Ekran görüntüsü 2025-11-23 212214" src="https://github.com/user-attachments/assets/12fb8208-87e3-4b14-b150-02553e1674e0" />
+
 ## ✨ Features
 
 - **Multi-Protocol Support**: SSH, HTTP, FTP honeypots
