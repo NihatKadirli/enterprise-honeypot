@@ -72,10 +72,4 @@ Run on isolated network/VM, not on production servers.
 
 MIT License - See LICENSE file for details.
 
-## 🤝 Contributing
 
-Contributions welcome! Open an issue or submit a pull request.
-
----
-
-Made with ❤️ for the Cybersecurity Community
